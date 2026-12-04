@@ -1,0 +1,42 @@
+<svg viewBox="0 0 654 216" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:1.5em auto;max-width:654px;width:100%;height:auto;font-family:Consolas,Monaco,monospace">
+<title>Cycle walking: the mixer shuffles 0..15; block 0 maps to 13, which is outside 0..9, so the mixer is applied again until it lands on 7</title>
+<defs><marker id="cw-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#81a2be"/></marker></defs>
+<rect x="10" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="27.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">0</text>
+<rect x="50" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="67.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="90" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="107.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="130" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="147.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="170" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="187.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="210" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="227.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">5</text>
+<rect x="250" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="267.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">6</text>
+<rect x="290" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="307.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">7</text>
+<rect x="330" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="347.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">8</text>
+<rect x="370" y="120" width="34" height="34" rx="6" fill="none" stroke="#81a2be" stroke-width="2"/>
+<text x="387.0" y="142.0" font-size="14" text-anchor="middle" fill="currentColor">9</text>
+<rect x="410" y="120" width="34" height="34" rx="6" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="427.0" y="142.0" font-size="14" text-anchor="middle" fill="#666">10</text>
+<rect x="450" y="120" width="34" height="34" rx="6" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="467.0" y="142.0" font-size="14" text-anchor="middle" fill="#666">11</text>
+<rect x="490" y="120" width="34" height="34" rx="6" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="507.0" y="142.0" font-size="14" text-anchor="middle" fill="#666">12</text>
+<rect x="530" y="120" width="34" height="34" rx="6" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="547.0" y="142.0" font-size="14" text-anchor="middle" fill="#666">13</text>
+<rect x="570" y="120" width="34" height="34" rx="6" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="587.0" y="142.0" font-size="14" text-anchor="middle" fill="#666">14</text>
+<rect x="610" y="120" width="34" height="34" rx="6" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="627.0" y="142.0" font-size="14" text-anchor="middle" fill="#666">15</text>
+<path d="M27.0,116 C27.0,-8.0 547.0,-8.0 547.0,114" fill="none" stroke="#81a2be" stroke-width="2" marker-end="url(#cw-arrow)"/>
+<path d="M547.0,116 C547.0,72.0 427.0,72.0 427.0,114" fill="none" stroke="#81a2be" stroke-width="2" marker-end="url(#cw-arrow)"/>
+<path d="M427.0,116 C427.0,72.0 307.0,72.0 307.0,114" fill="none" stroke="#81a2be" stroke-width="2" marker-end="url(#cw-arrow)"/>
+<text x="207.0" y="176" font-size="13" text-anchor="middle" fill="currentColor">the 10 real blocks</text>
+<text x="527.0" y="176" font-size="13" text-anchor="middle" fill="#666">outside, keep going</text>
+<text x="327.0" y="200" font-size="13" text-anchor="middle" fill="currentColor">position 0: 0 → 13 → 10 → 7</text>
+</svg>
