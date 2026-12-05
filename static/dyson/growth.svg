@@ -1,0 +1,30 @@
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Estimated AI datacenter power each June, 2023 to 2026, with growth from one year to the next" style="display:block;margin:1.5em auto;max-width:640px;width:100%;height:auto;font-family:Consolas,Monaco,monospace">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#666"/></marker></defs>
+<line x1="60" y1="250.0" x2="600" y2="250.0" stroke="#666" stroke-opacity="0.6" stroke-width="1"/>
+<text x="54.0" y="254.0" font-size="11" text-anchor="end" fill="#666">0 GW</text>
+<line x1="60" y1="184.4" x2="600" y2="184.4" stroke="#666" stroke-opacity="0.3" stroke-width="1"/>
+<text x="54.0" y="188.4" font-size="11" text-anchor="end" fill="#666">10 GW</text>
+<line x1="60" y1="118.8" x2="600" y2="118.8" stroke="#666" stroke-opacity="0.3" stroke-width="1"/>
+<text x="54.0" y="122.8" font-size="11" text-anchor="end" fill="#666">20 GW</text>
+<line x1="60" y1="53.1" x2="600" y2="53.1" stroke="#666" stroke-opacity="0.3" stroke-width="1"/>
+<text x="54.0" y="57.1" font-size="11" text-anchor="end" fill="#666">30 GW</text>
+<g><title>June 2023: about 1.2 GW</title><rect x="95.5" y="242.4" width="64" height="7.6" rx="3" fill="#81a2be"/></g>
+<text x="127.5" y="236.4" font-size="12" text-anchor="middle" fill="currentColor">1.2 GW</text>
+<text x="127.5" y="268.0" font-size="11" text-anchor="middle" fill="#666">June 2023</text>
+<g><title>June 2024: about 4.9 GW (4.2x a year earlier, 4 GW added)</title><rect x="230.5" y="217.9" width="64" height="32.1" rx="3" fill="#81a2be"/></g>
+<text x="262.5" y="211.9" font-size="12" text-anchor="middle" fill="currentColor">4.9 GW</text>
+<text x="262.5" y="268.0" font-size="11" text-anchor="middle" fill="#666">June 2024</text>
+<g><title>June 2025: about 14 GW (2.9x a year earlier, 9 GW added)</title><rect x="365.5" y="158.5" width="64" height="91.5" rx="3" fill="#81a2be"/></g>
+<text x="397.5" y="152.5" font-size="12" text-anchor="middle" fill="currentColor">14 GW</text>
+<text x="397.5" y="268.0" font-size="11" text-anchor="middle" fill="#666">June 2025</text>
+<g><title>June 2026: about 29 GW (2.1x a year earlier, 15 GW added)</title><rect x="500.5" y="61.3" width="64" height="188.7" rx="3" fill="#81a2be"/></g>
+<text x="532.5" y="55.3" font-size="12" text-anchor="middle" fill="currentColor">29 GW</text>
+<text x="532.5" y="268.0" font-size="11" text-anchor="middle" fill="#666">June 2026</text>
+<line x1="169.5" y1="226.0" x2="220.5" y2="226.0" stroke="#666" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="195.0" y="218.0" font-size="13" text-anchor="middle" fill="currentColor" font-weight="bold">4.2x</text>
+<line x1="304.5" y1="226.0" x2="355.5" y2="226.0" stroke="#666" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="330.0" y="218.0" font-size="13" text-anchor="middle" fill="currentColor" font-weight="bold">2.9x</text>
+<line x1="439.5" y1="226.0" x2="490.5" y2="226.0" stroke="#666" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="465.0" y="218.0" font-size="13" text-anchor="middle" fill="currentColor" font-weight="bold">2.1x</text>
+<text x="60.0" y="290.0" font-size="11" text-anchor="start" fill="#666">Estimated AI datacenter power, including 1.6x overhead (Epoch AI).</text>
+</svg>

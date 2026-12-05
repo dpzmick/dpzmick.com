@@ -77,9 +77,9 @@ summary { cursor: pointer; }
 summary:hover { text-decoration: underline; }
 
 .footpara {
-    width: 99%;
+    flex: 1;
+    min-width: 0;
     text-align: left;
-    float: right;
     padding: 0;
     margin: 0;
 }
@@ -93,6 +93,28 @@ table thead tr th {
     border-bottom: 2px solid #333;
 }
 
+/* opt in with #+ATTR_HTML: :class compact (add "numbers" to right-align all but the first column) */
+table.compact {
+    width: auto;
+    margin: 1.2em auto;
+    border-collapse: collapse;
+}
+
+table.compact th, table.compact td {
+    padding: 0.3em 1em;
+    text-align: left;
+}
+
+table.compact tbody tr:nth-child(even) {
+    background: rgba(127, 127, 127, 0.08);
+}
+
+table.compact.numbers th:not(:first-child),
+table.compact.numbers td:not(:first-child) {
+    text-align: right;
+    white-space: nowrap;
+}
+
 #postamble a {
     padding-right: 1em;
 }
@@ -102,8 +124,34 @@ table thead tr th {
 }
 
 .footdef {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6em;
     line-height: 1.5;
-    padding-bottom: 3px;
+    /* even padding so the highlight box is balanced; the negative margin keeps text aligned */
+    padding: 0.3em 0.5em;
+    margin: 0 -0.5em 0.3em;
+    border-radius: 4px;
+}
+
+.footdef sup {
+    flex: none;
+    min-width: 1.2em;
+    text-align: right;
+}
+
+/* highlight the footnote you jumped to, and the reference you jumped back to */
+.footdef:has(:target) {
+    background: rgba(129, 162, 190, 0.18);
+}
+
+a[id^="fnr"]:target {
+    background: rgba(129, 162, 190, 0.35);
+    border-radius: 3px;
+}
+
+a[id^="fn"] {
+    scroll-margin-top: 30vh;
 }
 
 #perf-stats {
