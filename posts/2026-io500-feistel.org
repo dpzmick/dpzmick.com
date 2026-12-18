@@ -1,0 +1,66 @@
+#+TITLE: Feistel Networks for Random Block Orders
+#+DATE: <2026-12-18>
+
+In my [[./2026-io500-random-order.html][last post]], Claude and I proposed a new way for the [[https://io500.org/][IO500]] storage benchmark to pick its random read order.
+The test tries to read every block of an =N=-block file exactly once, in a random order, without storing a shuffled list.
+
+We created a function that shuffles =k=-bit numbers, picking =k= so that the range =[0, 2^k)= covers the entire file.
+We shuffled using a bit mixer (see the last post).
+Then we used [[https://web.cs.ucdavis.edu/~rogaway/papers/subset.pdf][cycle walking]] (also known as "trying again"): if the shuffle lands in =[N, 2^k)=, shuffle again.
+
+A reviewer pointed out some discomfort with our made-up mixer constants, recommending we take a look at [[https://en.wikipedia.org/wiki/Feistel_cipher][Feistel networks]], so we built one.
+
+A Feistel network takes a =k=-bit number =x= and splits it into two halves: =L= (the high bits) and =R= (the low bits).
+It operates in rounds, with each round mixing =R= into =L=.
+This mixing is done with some function =f=, which takes a half and returns a random-looking number of the same size.
+Then it swaps the two halves.
+
+After a few rounds, it joins the halves back into a =k=-bit number:
+
+#+begin_src c
+uint64_t feistel(uint64_t x) {
+  uint64_t L = high_half(x);
+  uint64_t R = low_half(x);
+  for (int round = 0; round < 8; round++) {
+    uint64_t new_L = R;
+    uint64_t new_R = L ^ f(round, R);
+    L = new_L;
+    R = new_R;
+  }
+  return join(L, R);
+}
+#+end_src
+
+Note that =f= takes the round number so it can vary its behavior per round.
+(If =k= is odd, one half just gets the extra bit.)
+
+We can keep our reversibility property (important for the bijection, again see the last post) with any =f=, including an =f= that is not itself reversible.
+Consider this code:
+
+#+begin_src c
+uint64_t unfeistel(uint64_t y) {
+  uint64_t L = high_half(y);
+  uint64_t R = low_half(y);
+  for (int round = 7; round >= 0; round--) {
+    uint64_t old_R = L;
+    uint64_t old_L = R ^ f(round, old_R);
+    L = old_L;
+    R = old_R;
+  }
+  return join(L, R);
+}
+#+end_src
+
+After a round, the new =L= is the old =R=, so we can recompute =f= of it and xor it back out of the other half.
+Since ~unfeistel(feistel(x)) == x~ for every =x=, =feistel= is a bijection on =[0, 2^k)=.
+Cycle walking then handles the =[N, 2^k)= range, same as before.
+
+Nothing in the network depends on =k=, so there are no constants to tune.
+All of the mixing comes from =f=.
+
+For =f=, the reviewer suggested [[https://en.wikipedia.org/wiki/SipHash][SipHash-2-4]], a keyed hash designed for short inputs.
+A cheaper, unkeyed mixer like =splitmix64= would work fine as =f=, but it's nice to stick to well-known techniques, so the SipHash version is what IOR now uses by default.
+
+The Feistel version is slower than the bit mixer (about 150 ns per block on my laptop, vs about 5 ns), but both are tiny next to reading 4 KiB from storage.
+
+Overall, pretty neat.
