@@ -1,0 +1,34 @@
+<svg viewBox="0 0 460 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="From 3 + |1, subtract 1 + |3 by moving left 1 and down 3 to 2 plus neccative 2." style="display:block;margin:1.5em auto;max-width:460px;width:100%;height:auto;font-family:Consolas,Monaco,monospace">
+<defs><marker id="subtract-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<line x1="28.0" y1="316.0" x2="428.0" y2="316.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="276.0" x2="428.0" y2="276.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="236.0" x2="428.0" y2="236.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="156.0" x2="428.0" y2="156.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="116.0" x2="428.0" y2="116.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="76.0" x2="428.0" y2="76.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="36.0" x2="428.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="316.0" x2="28.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="68.0" y1="316.0" x2="68.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="108.0" y1="316.0" x2="108.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="148.0" y1="316.0" x2="148.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="188.0" y1="316.0" x2="188.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="228.0" y1="316.0" x2="228.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="268.0" y1="316.0" x2="268.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="308.0" y1="316.0" x2="308.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="348.0" y1="316.0" x2="348.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="388.0" y1="316.0" x2="388.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="428.0" y1="316.0" x2="428.0" y2="36.0" stroke="#666" stroke-width="1" stroke-opacity=".25"/>
+<line x1="28.0" y1="196.0" x2="428.0" y2="196.0" stroke="#666" stroke-width="2" />
+<line x1="188.0" y1="196.0" x2="188.0" y2="36.0" stroke="#4caf50" stroke-width="2" />
+<line x1="188.0" y1="196.0" x2="188.0" y2="316.0" stroke="#ac83e8" stroke-width="2" />
+<text x="188.0" y="341.0" font-size="14" text-anchor="middle" fill="#ac83e8" font-weight="bold">neccative</text>
+<text x="188.0" y="17.0" font-size="14" text-anchor="middle" fill="#4caf50" font-weight="bold">pleccative</text>
+<text x="428.0" y="185.0" font-size="14" text-anchor="end" fill="currentColor" font-weight="normal">normal</text>
+<text x="178.0" y="219.0" font-size="14" text-anchor="middle" fill="currentColor" font-weight="normal">0</text>
+<line x1="308.0" y1="156.0" x2="269.6" y2="271.3" stroke="currentColor" stroke-width="2" marker-end="url(#subtract-arr)"/>
+<circle cx="308" cy="156" r="4" fill="currentColor"/>
+<circle cx="268" cy="276" r="4" fill="currentColor"/>
+<text x="318.0" y="146.0" font-size="14" text-anchor="start" fill="currentColor" font-weight="bold">3 + <tspan fill="#4caf50">|1</tspan></text>
+<text x="278.0" y="294.0" font-size="14" text-anchor="start" fill="currentColor" font-weight="bold">2 + <tspan fill="#ac83e8">‖2</tspan></text>
+<text x="302.0" y="221.0" font-size="14" text-anchor="start" fill="currentColor" font-weight="normal">− (1 + <tspan fill="#4caf50">|3</tspan>)</text>
+</svg>

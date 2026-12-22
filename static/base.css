@@ -193,3 +193,20 @@ a[id^="fn"] {
         white-space: inherit;
     }
 }
+
+/* opt in with #+begin_aside ... #+end_aside */
+aside {
+    border-left: 3px solid #666;
+    padding-left: 1em;
+    margin: 1.2em 0;
+    font-size: 0.94em;
+    opacity: 0.85;
+}
+
+aside p:first-child {
+    margin-top: 0;
+}
+
+aside p:last-child {
+    margin-bottom: 0;
+}

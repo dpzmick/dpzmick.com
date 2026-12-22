@@ -16,7 +16,7 @@
       window.localStorage.getItem("theme") === "light" ? "#ffffff" : "#1d1f21";
   </script>
   <script type='text/javascript' src='/static/scripts.js' defer></script>
-  <link rel='stylesheet' type='text/css' href='/static/base.css?v=6' />
+  <link rel='stylesheet' type='text/css' href='/static/base.css?v=7' />
   <script>
     // write the right sheet directly, so light mode never loads the dark one
     document.write("<link rel='stylesheet' type='text/css' id='theme-css' href='/static/" +
@@ -34,7 +34,7 @@
   </div>
   <div id="content">
     <header>
-      <h1 class="title">{{ TITLE }}</h1>
+      <h1 class="title">{{#DISPLAY_TITLE}}{{{DISPLAY_TITLE}}}{{/DISPLAY_TITLE}}{{^DISPLAY_TITLE}}{{ TITLE }}{{/DISPLAY_TITLE}}</h1>
     </header>
 
     {{{ BODY }}}

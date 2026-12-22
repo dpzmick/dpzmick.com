@@ -28,9 +28,6 @@ We need two things to understand this: a way to write rhythms as zeros and ones,
 
 #+begin_export html
 <style>
-  aside { border-left: 3px solid #666; padding-left: 1em; margin: 1.2em 0; font-size: 0.94em; opacity: 0.85; }
-  aside p:first-child { margin-top: 0; }
-  aside p:last-child { margin-bottom: 0; }
   details { border-left: 3px solid transparent; padding-left: 1em; margin: 1.2em 0; }
   details[open] { border-left-color: #666; }
   /* exported raw, so not in a <p> and gets no margins from anything */
